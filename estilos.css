@@ -1,0 +1,209 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f2f0eb;
+    color: #1e3932;
+    padding-bottom: 50px;
+}
+
+/* Menú Principal */
+.menu-principal {
+    background-color: #006241;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 30px;
+}
+
+.menu-principal .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: bold;
+    font-size: 1.3rem;
+}
+
+.menu-principal ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.menu-principal a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.menu-principal a:hover {
+    background-color: #1e3932;
+}
+
+/* Barra de Herramientas */
+.barra-herramientas {
+    background-color: #d4e9e2;
+    padding: 10px 30px;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    border-bottom: 1px solid #b5d5ca;
+}
+
+.barra-herramientas button {
+    background-color: #ffffff;
+    border: 1px solid #006241;
+    color: #006241;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.barra-herramientas button:hover {
+    background-color: #006241;
+    color: white;
+}
+
+.form-busqueda {
+    margin-left: auto;
+    display: flex;
+    gap: 5px;
+}
+
+.form-busqueda input {
+    padding: 6px;
+    border: 1px solid #006241;
+    border-radius: 4px;
+}
+
+/* Contenedor Principal */
+.contenedor {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 25px;
+    padding: 25px 30px;
+}
+
+.tarjeta {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+}
+
+h2 {
+    color: #006241;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #d4e9e2;
+    padding-bottom: 8px;
+}
+
+/* Formularios */
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 12px;
+    margin-bottom: 5px;
+}
+
+label.inline {
+    display: inline;
+    font-weight: normal;
+    margin-right: 12px;
+}
+
+input[type="text"], select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.grupo-opciones {
+    background: #f9f9f9;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #eee;
+}
+
+.botones-form {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.btn-verde {
+    background-color: #00754a;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+}
+
+.btn-verde:hover {
+    background-color: #006241;
+}
+
+.btn-cancelar {
+    background-color: #888;
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+/* Tabla */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+    font-size: 0.9rem;
+}
+
+th {
+    background-color: #1e3932;
+    color: white;
+}
+
+.acciones a {
+    padding: 5px 8px;
+    border-radius: 4px;
+    color: white;
+    text-decoration: none;
+    margin-right: 4px;
+}
+
+.btn-editar { background-color: #e0a800; }
+.btn-eliminar { background-color: #c82333; }
+
+/* Barra de Estado */
+.barra-estado {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: #1e3932;
+    color: white;
+    padding: 8px 30px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+}
